@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F7F6F2" android:padding="24dp">
+ <TextView android:id="@+id/aboutBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="←  Calculator" android:textColor="#245C49" android:textSize="16sp" android:padding="6dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About Kilovia" android:textColor="#173F35" android:textSize="28sp" android:textStyle="bold" android:paddingTop="12dp" android:paddingBottom="16dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="⚡  Kilovia" android:textColor="#245C49" android:textSize="22sp" android:textStyle="bold" android:padding="16dp" android:background="#E8EFE9"/>
+ <ImageView android:id="@+id/profilePhoto" android:layout_width="120dp" android:layout_height="120dp" android:layout_gravity="center_horizontal" android:layout_marginTop="14dp" android:scaleType="centerCrop" android:src="@drawable/profile_photo" android:contentDescription="Profile photo"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Student information" android:textColor="#173F35" android:textStyle="bold" android:textSize="16sp" android:paddingTop="20dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Name: NURHIDAYAH BINTI MUHAIMI\nStudent ID: 2024804248\nCourse: ICT602 - MOBILE TECHNOLOGY AND DEVELOPMENT" android:textColor="#777C78" android:textSize="14sp" android:paddingTop="8dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="How to use" android:textColor="#173F35" android:textStyle="bold" android:textSize="16sp" android:paddingTop="22dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. The billing month is set automatically.\n2. Enter electricity usage between 1 and 1,000 kWh.\n3. Tap Calculate bill to view the estimated charges.\n4. Tap Save bill to store the record.\n5. Open History to view, edit or delete saved bills." android:textColor="#777C78" android:textSize="14sp" android:paddingTop="8dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Website / Repository" android:textColor="#173F35" android:textStyle="bold" android:paddingTop="20dp"/>
+ <TextView android:id="@+id/aboutWebsite" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="github.com/your-username/kilovia" android:textColor="#245C49" android:textStyle="bold" android:paddingTop="8dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="© 2026 Kilovia. All rights reserved." android:textColor="#777C78" android:textSize="12sp" android:paddingTop="24dp"/>
+
+ <include layout="@layout/bottom_navigation" android:layout_width="match_parent" android:layout_height="72dp"/>
+
+</LinearLayout>

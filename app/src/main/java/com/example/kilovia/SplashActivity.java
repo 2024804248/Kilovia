@@ -1,0 +1,3 @@
+package com.example.kilovia;
+import android.os.Bundle;import android.os.Handler;import android.os.Looper;import android.content.Intent;import androidx.appcompat.app.AppCompatActivity;
+public class SplashActivity extends AppCompatActivity {@Override protected void onCreate(Bundle b){super.onCreate(b);setContentView(R.layout.activity_splash);new Handler(Looper.getMainLooper()).postDelayed(()->{startActivity(new Intent(this,MainActivity.class));finish();},1800);}}

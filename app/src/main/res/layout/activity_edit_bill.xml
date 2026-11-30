@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F7F6F2" android:padding="20dp">
+ <TextView android:id="@+id/editBack" android:layout_width="match_parent" android:layout_height="58dp" android:gravity="center_vertical" android:text="←   Back to Bill Detail" android:textColor="#245C49" android:textSize="20sp" android:textStyle="bold" android:paddingStart="8dp" android:paddingEnd="8dp" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edit Bill" android:textColor="#173F35" android:textSize="28sp" android:textStyle="bold" android:paddingTop="12dp" android:paddingBottom="18dp"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Billing month" android:textColor="#777C78" android:textSize="12sp" android:textStyle="bold"/>
+ <Spinner android:id="@+id/editMonth" android:layout_width="match_parent" android:layout_height="56dp" android:backgroundTint="#245C49" android:paddingStart="8dp" android:paddingEnd="8dp" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Electricity usage (kWh)" android:textColor="#777C78" android:textSize="12sp" android:textStyle="bold" android:paddingTop="12dp"/>
+ <EditText android:id="@+id/editUsage" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="Enter usage from 1 to 1,000" android:textColor="#173F35" android:paddingBottom="12dp"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+  <Button android:id="@+id/editCalculate" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="Calculate" android:textColor="#FFFFFF" android:backgroundTint="#245C49"/>
+  <Button android:id="@+id/editReset" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="Reset" android:textColor="#245C49" android:backgroundTint="#E8EFE9" android:layout_marginStart="8dp"/>
+ </LinearLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E8EFE9" android:padding="16dp" android:layout_marginTop="18dp">
+  <TextView android:text="Total charges" android:textColor="#777C78" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <TextView android:id="@+id/editCharges" android:text="RM 0" android:textColor="#173F35" android:textSize="18sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="12dp"/>
+  <TextView android:id="@+id/editRebate" android:text="Rebate (5%): RM 0.00" android:textColor="#245C49" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="12dp"/>
+  <TextView android:text="Final cost" android:textColor="#245C49" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <TextView android:id="@+id/editFinalCost" android:text="RM 0.00" android:textColor="#245C49" android:textSize="26sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="4dp"/>
+ </LinearLayout>
+ <Button android:id="@+id/editUpdate" android:layout_width="match_parent" android:layout_height="64dp" android:text="Update record" android:textColor="#FFFFFF" android:backgroundTint="#245C49" android:layout_marginTop="20dp"/>
+
+ <include layout="@layout/bottom_navigation" android:layout_width="match_parent" android:layout_height="72dp"/>
+
+</LinearLayout>

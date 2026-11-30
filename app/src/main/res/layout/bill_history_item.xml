@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E8EFE9" android:padding="18dp" android:layout_marginBottom="4dp">
+ <TextView android:id="@+id/historyMonth" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="November" android:textColor="#173F35" android:textSize="22sp" android:textStyle="bold" />
+ <TextView android:id="@+id/historyFinalCost" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Final cost: RM 31.06" android:textColor="#245C49" android:textSize="18sp" android:textStyle="bold" android:paddingTop="6dp" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tap to view details" android:textColor="#777C78" android:textSize="14sp" android:paddingTop="8dp" />
+</LinearLayout>

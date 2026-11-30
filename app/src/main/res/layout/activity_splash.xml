@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="#F7F6F2" android:padding="28dp">
+ <TextView android:layout_width="104dp" android:layout_height="104dp" android:gravity="center" android:text="⚡" android:textSize="54sp" android:textColor="#FFFFFF" android:backgroundTint="#245C49" android:background="@android:drawable/btn_default"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="KILOVIA" android:textColor="#173F35" android:textSize="34sp" android:textStyle="bold" android:letterSpacing="0.12" android:layout_marginTop="20dp"/>
+ <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Electricity, made simpler." android:textColor="#777C78" android:textSize="15sp" android:layout_marginTop="8dp"/>
+</LinearLayout>

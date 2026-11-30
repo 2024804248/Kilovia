@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F7F6F2" android:padding="18dp">
+ <TextView android:id="@+id/billsBack" android:layout_width="match_parent" android:layout_height="58dp" android:gravity="center_vertical" android:text="←   Back to Calculator" android:textColor="#245C49" android:textSize="20sp" android:textStyle="bold" android:paddingStart="8dp" android:paddingEnd="8dp" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="History" android:textSize="30sp" android:textStyle="bold" android:textColor="#173F35" android:paddingTop="8dp" android:paddingBottom="6dp" />
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your saved electricity bills" android:textSize="16sp" android:textColor="#777C78" android:paddingBottom="16dp" />
+ <TextView android:id="@+id/emptyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No bills saved yet.
+Calculate and save a bill to see it here." android:textColor="#777C78" android:textSize="18sp" android:gravity="center" android:padding="24dp" android:visibility="gone" />
+ <ListView android:id="@+id/billsListView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="@android:color/transparent" android:dividerHeight="12dp" android:background="@android:color/transparent" android:paddingBottom="10dp" />
+
+ <include layout="@layout/bottom_navigation" android:layout_width="match_parent" android:layout_height="72dp"/>
+
+</LinearLayout>
